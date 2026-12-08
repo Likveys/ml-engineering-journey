@@ -43,7 +43,7 @@ print(unique_participants)  # выводит {12, 15, 18}
 book_pages = 350
 tempature = 18.5
 name = "User name"
-answer = input("Есть ли билет? (Да/Нет): ").strip().lower()
+answer = "да"
 has_ticket = answer == "да"
 print(has_ticket)  # True при вводе «да», иначе False
 print(type(has_ticket))  # <class 'bool'>
@@ -77,10 +77,18 @@ for attempt in range(1, 4):
     )  # По очереди выводит "Попытка 1", "Попытка 2", "Попытка 3"
 # break и continue — как управлять циклом
 products = ["хлеб", "", "сыр", "стоп", "яблоки"]
-
 for product in products:
     if product == "":
         continue  # Пропускаем пустой продукт
     if product == "стоп":
         break  # Прерываем цикл при нахождении винограда
     print(product)
+# enumerate — элемент вместе с его номером
+names = ["Alex", "John", "Mike"]
+for index, name in enumerate(names, start=1):
+    print(f"Индекс: {index}, Имя: {name}")
+# zip — элементы двух последовательностей попарно
+names = ["Alex", "John", "Mike"]
+scores = [12, 9, 15]
+for name, score in zip(names, scores):
+    print(f"Имя: {name}, Баллы: {score}")
