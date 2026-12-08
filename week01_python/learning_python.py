@@ -59,3 +59,28 @@ tags = ["ml", "python", "ml", "numpy"]
 unique_tags = list(set(tags))
 
 # Часть 2.
+while answer not in ("да", "нет"):
+    answer = input("Попробуй ещё раз (да/нет): ").strip().lower()
+    if answer == "да":
+        print("Вы можете войти.")
+    elif answer == "нет":
+        print("Вход запрещен.")
+    else:
+        print("Введите корректный ответ: 'Да' или 'Нет'.")
+# for, while, range - циклы. for используется для перебора элементов в коллекции, while выполняется, пока условие истинно, range генерирует последовательность чисел.
+cart = ["apple", "banana", "orange"]
+for product in cart:
+    print(product)
+for attempt in range(1, 4):
+    print(
+        "Попытка", attempt
+    )  # По очереди выводит "Попытка 1", "Попытка 2", "Попытка 3"
+# break и continue — как управлять циклом
+products = ["хлеб", "", "сыр", "стоп", "яблоки"]
+
+for product in products:
+    if product == "":
+        continue  # Пропускаем пустой продукт
+    if product == "стоп":
+        break  # Прерываем цикл при нахождении винограда
+    print(product)
