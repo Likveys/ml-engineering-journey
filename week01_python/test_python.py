@@ -23,6 +23,7 @@ elif operation == "/":
     else:
         result = a / b
         print(f"Результат: {result}")
+# 2 задание.
 spisok = [-8, -3, -12, -5]
 for i in range(len(spisok)):
     if i == 0:
@@ -34,3 +35,35 @@ for i in range(len(spisok)):
         if spisok[i] < minimum:  # noqa: PLR1730
             minimum = spisok[i]
 print(f"Максимум: {maximum}, Минимум: {minimum}")
+# 3 задание.
+numberses = []
+numbers = [2, 4, 9]
+total = 0
+for number in numberses:
+    total += number
+if len(numberses) > 0:
+    average = total / len(numberses)
+    print("Среднее значение:", average)
+if len(numberses) <= 0:
+    print("Нет чисел")
+# 4 задание.
+coders = ["ml", "python", "ml", "numpy", "python"]
+seen = set()
+result = []
+for coder in coders:
+    if coder not in seen:
+        seen.add(coder)
+        result.append(coder)
+print(result)
+# 5 задание.
+hash = "Кот спит кот"
+words = hash.lower().split()
+for index, word in enumerate(words, start=2):
+    if index == 2:
+        word_count = {word: 1}
+    else:
+        if word in word_count:
+            word_count[word] += 1
+        else:
+            word_count[word] = 1
+print(word_count)
